@@ -36,9 +36,9 @@ img {
 }
 #intro p {
     font-size: 110%;
-    line-height: 1.5;
-   
-}
+    line-height: 1.5
+    ;
+} 
 .profile {
     text-align: center;
     flex: 1;

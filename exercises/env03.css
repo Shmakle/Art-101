@@ -1,0 +1,118 @@
+html {
+    background-image: url("../images/lab.png");
+    
+    }
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    max-width: 400px;
+
+}
+
+#top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#top > button {
+    position: static;
+    transform: none;
+}
+
+#bottom {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+    padding: 1rem;
+}
+
+#bottom img {
+    margin: 0;
+    height: auto;
+}
+ 
+#crazyG {
+    display: block;
+    margin: auto;
+    padding: px;
+    left:50px;
+    top:120px;
+    width:280px;
+    background-color: rgba(209, 183, 150, 0.267);
+}
+
+
+#tiny{
+    display: block;
+    margin: auto; 
+    padding: px;
+    right: 380px;
+    bottom: 100px;
+    width: 170px;
+    border-style:solid;
+    border-color: rgba(222, 184, 135, 0.413);
+    border-width: 10px;
+    border-radius: 20%; 
+    background-color: rgba(209, 183, 150, 0.267);
+}
+
+
+#tub{
+    display: block;
+    margin:auto;
+    padding: px;
+    left:22%;
+    top: 20%;  
+    width: 300px;
+    border-style:solid;
+    border-color: rgba(222, 184, 135, 0.413);
+    border-width: 10px;
+    border-radius: 20%; 
+    background-color: rgba(209, 183, 150, 0.267);
+}
+
+button{
+    box-sizing: border-box;
+    max-width: 320px;
+    margin: 16px auto;
+    padding: 12px 18px;
+    border: 2px solid rgba(100, 75, 55, 0.6);
+    border-radius: 18px;
+    background: #e4c6818f;
+    line-height: 1.4;
+}
+/* dunno why the mood is not a part of the out put*/
+#output:empty {
+    display: none;
+}
+#output p {
+    margin: 8px 0 0;
+    color: rgb(109, 223, 185);
+}
+
+#bottom{
+flex-wrap: 1;
+display:flex;
+justify-content: center;
+
+}
+
+#crazyG:hover{
+  width: 320px;  
+} 
+
+#tub:hover{
+ width: 320px;
+}
+
+#tiny:hover{
+ width:200px;
+}
